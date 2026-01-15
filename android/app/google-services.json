@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "532252816271",
+    "project_id": "homing-2fcba",
+    "storage_bucket": "homing-2fcba.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532252816271:android:62deee76cbb2c309e4d1fa",
+        "android_client_info": {
+          "package_name": "com.example.homing"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "532252816271-tmarhvm51e8dea82pn2chdieas82jg7l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdTIEja8aqHS2qb61BDIvjInJeOlWofRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "532252816271-tmarhvm51e8dea82pn2chdieas82jg7l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
